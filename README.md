@@ -1,8 +1,10 @@
-# Dilux Lane - Halftone Website
+# HALFTONE
 
 ![Screenshot](docs/screenshot.png)
 
 A dark, motion-led portfolio site with a canvas dot-matrix hero, staggered menu, tools tree, screenshot marquee and four project cards.
+
+**Live site:** https://dilux-lane-halftone-website-zyberlane.vercel.app
 
 ## Highlights
 - Canvas halftone hero, preloader, letter-reveal headings
