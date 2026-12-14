@@ -1,6 +1,6 @@
 # HALFTONE
 
-![Screenshot](screenshot-hero.png)
+![Screenshot](img/og-image.jpg)
 
 A dark, motion-led portfolio site with a canvas dot-matrix hero, staggered menu, tools tree, screenshot marquee and four project cards.
 
